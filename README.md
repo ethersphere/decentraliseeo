@@ -1,5 +1,8 @@
 # NFT Minter Dapp for Decentralised Earth Observation Manifesto
 
+> **Maintained by:** devrel team
+
+
 ## Developing
 
 Once you've cloned the project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
